@@ -2,8 +2,8 @@
 class Suru < Formula
   desc "日本語の関数型プログラミング言語「する」(インタプリタ・型検査・コンパイラ・言語サーバー)"
   homepage "https://github.com/suru-lang/suru"
-  url "https://github.com/suru-lang/suru/archive/refs/tags/v0.13.2.tar.gz"
-  sha256 "8644ab1f6a83b642d5b07d4aad78ce98893d729626a34a354e669f81dc1cbc85"
+  url "https://github.com/suru-lang/suru/archive/refs/tags/v0.14.0.tar.gz"
+  sha256 "0d80aeb642b865f6af5f9273c7b45c5beebc3ffbca93516e52591d128c28a4b5"
   license all_of: ["GPL-3.0-or-later", "MIT"]
   head "https://github.com/suru-lang/suru.git", branch: "main"
 
@@ -18,6 +18,7 @@ class Suru < Formula
 
     # Python 版はリポジトリと同じ並び(suru.py の隣に lib/ と runtime/)で libexec に置く
     libexec.install "suru.py", "suru_check.py", "suru_compile.py", "lib", "runtime"
+    (libexec/"docs").install "docs/AIの手引き.md"  # suru --手引き で出す
     python = Formula["python@3.13"].opt_bin/"python3.13"
     (bin/"suru").write <<~SH
       #!/bin/sh

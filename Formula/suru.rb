@@ -2,8 +2,8 @@
 class Suru < Formula
   desc "日本語の関数型プログラミング言語「する」(インタプリタ・型検査・コンパイラ・言語サーバー)"
   homepage "https://github.com/suru-lang/suru"
-  url "https://github.com/suru-lang/suru/archive/refs/tags/v0.15.0.tar.gz"
-  sha256 "85bd441aaeb7d5b7d716ac0e097e2bf65e8a2173ab379399f722d0703a252c2b"
+  url "https://github.com/suru-lang/suru/archive/refs/tags/v0.16.0.tar.gz"
+  sha256 "23e424e8ff1b0292aee3bc999ded03263e10a2c21b55bbba20186e73ab676c52"
   license all_of: ["GPL-3.0-or-later", "MIT"]
   head "https://github.com/suru-lang/suru.git", branch: "main"
 
